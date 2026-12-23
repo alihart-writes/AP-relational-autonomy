@@ -1,2 +1,3 @@
-# AP-relational-autonomy
-The official digital edition of AP: Relational Autonomy in Praxis by Ali Hart. Exploring Autonomous Praxiarchy, interdependence, collective self-governance, mutual aid and liberation beyond structural domination. Includes the complete illustrated book and downloadable PDF editions. Published independently through The Autonomous Archive.
+# Relational Autonomy in Praxis
+
+Upload all files at repository root. In Settings → Pages select Deploy from a branch, main, / (root). No build required.
